@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teetat's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container">
+            <!-- 1. ปุ่ม 3 ขีด (Hamburger Menu) - จะแสดงบนจอเล็กเท่านั้น -->
+            <button class="menu-toggle" aria-controls="mobile-menu" aria-expanded="false">
+                <!-- SVG Icon สำหรับปุ่ม 3 ขีด -->
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6H20M4 12H20M4 18H20" stroke="#E0D7FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+    
+            <!-- 2. ชื่อ Portfolio (โลโก้) - จัดกึ่งกลางด้วย CSS -->
+            <div class="logo">
+                <a href="#hero">Teetat's Portfolio</a>
+            </div>
+    
+            <!-- 3. เมนูสำหรับจอใหญ่ (Desktop Nav) - จะซ่อนบนจอเล็ก -->
+            <nav class="desktop-nav-links">
+                <ul class="nav-links">
+                    <!-- แก้ไข href ให้ตรงตาม id ใน section -->
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#technology">Tech Skill</a></li>
+                    <li><a href="#works">My Project</a></li>
+                    <li><a href="#activities">Activity</a></li>
+                    <li><a href="#certificates">Certificate</a></li>
+                    <li><a href="#contact">Contact</a></li> <!-- เพิ่ม Contact สำหรับ Nav Bar -->
+                </ul>
+            </nav>
+        </div>
+    
+        <!-- 4. เมนูสำหรับมือถือ (Mobile Nav) - ซ่อนอยู่ตอนแรก -->
+        <nav class="mobile-nav-links" id="mobile-menu">
+            <ul class="nav-links">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#technology">Tech Skill</a></li>
+                <li><a href="#works">My Project</a></li>
+                <li><a href="#activities">Activity</a></li>
+                <li><a href="#certificates">Certificate</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="fade-in-section">
+      <canvas id="particle-canvas"></canvas>
+      <div class="content">
+        <img src="images/profile.jpg" alt="Profile">
+        <h1>Mr.Teetat  Chumanee</h1>
+        <p>Hatyaiwittayalai  school | Computer engineer</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="fade-in-section">
+      <h2>About Me</h2>
+      <div class="about-container">
+        <img src="images/about.jpg" alt="Profile">
+        <p>
+My name is Teetat  Chumanee, by the way just call me P. I'm 18 years old, born on August 21, 2007, and I'm Thai. I live in Hatyai, Songkhla, next year I will graduate from Hatyaiwittayalai  school, I'm a Science and Mathematics student. I have been deep interested in computers since i was a kids, because I have learned and tried many programs that i have never know, so it's like opening my mind. My main passion is software engineer and AI developer like Tony Stark, and I hope in the future, I will be able to create t Skill that can change our country and the world</p>
+      </div>
+    </section>
+
+    <section id="technology" class="fade-in-section">
+    <h2>Tech Skill</h2>
+    <div class="tech-grid">
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"><p>HTML</p></div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"><p>CSS</p></div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"><p>JS</p></div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"><p>Python</p></div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code"><p>VS Code</p></div>
+    </div>
+</section>
+
+
+    <!-- Works Section -->
+    <section id="works" class="fade-in-section">
+      <h2>My Project</h2>
+      <div class="work-grid">
+        <div class="work-itemsp"><img src="images/Gamejam.jpg" alt="Work1">
+          <a href="https://prapdragon.itch.io/exeeternal" target="_blank">
+            <p><strong>EXE:Eternal</strong></p>
+          </a>
+            <p>This game was create by Unity for 48 hrs under the topic of "you are system" in Hamster Hub Gamejam 2025. you will play the role of character in the old version of the game that was dropped into the recycle bin. you will have to collect all of glichts that appear in the game to revenge your Dev</p>
+        </div>
+        <div class="work-item"><img src="images/Thaifood.jpg" alt="Work2">
+          <a href="https://mrteetat008-blip.github.io/Thai-food/" target="_blank">
+            <p><strong>Thai-food</strong></p>
+          </a>
+            <p>This website was create by HTML,CSS and Javascript. you can find a wide variety of Thai dishes, the type of food we have such as main dishes,appetizer,dessert and drinks. let's choose your favorite menu and learn how to do it!</p>
+        </div><div class="work-item"><img src="images/Calx2.jpg" alt="Work3">
+          <a href="https://mrteetat008-blip.github.io/calx2/" target="_blank">
+            <p><strong>Calx2</strong></p>
+          </a>
+            <p>This website was create by HTML,CSS and Javascript. if you feel dissatisfied with your appearance, we can help you. you can choose 2 program: Gain weight or Loss weight, then we will arrange your eating program for each day.we will help you calculated various nutrients to be able to achieve your goals.</p>
+        </div>
+        <div class="work-item"><img src="images/Currency.jpg" alt="Work4">
+          <a href="https://mrteetat008-blip.github.io/Currency/" target="_blank">
+            <p><strong>Currency</strong></p>
+          </a>
+            <p>This website was create by HTML,CSS and Javascript. this website allows you to check the exchange rates between currencies, helping you see how much your money is worth in the currency you’re interested in.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="fade-in-section">
+    <h2>Activity</h2>
+    <div class="Activities-grid">
+      <div class="Activities-item">
+        <div class="activity-images">
+          <img src="images/Gamebuild.jpeg"> 
+          <img src="images/Gamebg.png"> 
+          <img src="images/Gameskill.png">
+        </div>
+        <p><strong>Hamster Hub Gamejam 2025</strong></p>
+        <p>I had the opportunity to participate in the Hamster Hub gamejam 2025. The competition had 48 hours to create a game under the theme "You are the system". I was responsible for drawing the background and character skills, as well as programming codes related to the map and character skills.</p>
+      </div>
+      <div class="Activities-item">
+        <div class="activity-images">
+          <img src="images/LGXI1.jpeg"> 
+          <img src="images/LGXI2.jpeg"> 
+          <img src="images/LGXI3.jpeg"> 
+          <img src="images/LGXI4.jpeg">
+        </div>
+        <p><strong>LGI_XI 2025</strong></p>
+        <p>I attended the LGI Camp on the 11th, where I learning about the Faculty of Engineering at Prince of Songkla University. I spent 7 days and 6 nights overnight at the camp. During my time at the camp, I studied every branch of the Faculty of Engineering at the university. On the last day, I took a test to measure my knowledge in the various fields I had studied. I was ranked 14th out of 119 people.</p>
+      </div>
+      <div class="Activities-item">
+        <div class="activity-images">
+          <img src="images/EQ1.jpeg"> 
+          <img src="images/EQ2.jpeg"> 
+          <img src="images/EQ3.jpeg"> 
+        </div>
+        <p><strong>Engineering Quest 3nd 2024</strong></p>
+        <p>I participated in Engineering Quest 3nd Competition of the King Mongkut's University of Technology Thonburi's Competition. The competition was in the form of an engineering knowledge test with 3 people per team, The competition consisted of three rounds. Unfortunately, our team did not make it to the final round. However, this competition taught me that we should be more prepared and know how to manage our time well if we want to achieve our goals.</p>
+      </div>
+      <div class="Activities-item">
+        <div class="activity-images">
+          <img src="images/CPE1.jpeg"> 
+          <img src="images/CPE2.jpeg"> 
+          <img src="images/CPE3.jpeg"> 
+        </div>
+        <p><strong>It's all about computer engineer 2024</strong></p>
+        <p>I attended a computer engineering training camp at Prince of Songkla University. It was an overnight camp for 4 days and 3 nights, where the faculty divided the students into groups based on their interests. I therefore chose to study in the generative AI to help improve work efficiency. It helped me understand the use prompt AI in various tasks.</p>
+      </div>
+      <div class="Activities-item">
+        <div class="activity-images">
+          <img src="images/FM1.jpeg"> 
+          <img src="images/FM2.jpeg"> 
+          <img src="images/FM3.jpeg"> 
+        </div>
+        <p><strong>Faculty of Engineering study tour by Findme</strong></p>
+        <p>The Findme Institute of Education took us on a study tour of the Faculty of Engineering at Prince of Songkla University. The event discussed university-level study, including preparation methods, required scores, and various scholarships offered by the university for students interested in pursuing a degree. There was also a tour of the university's various engineering faculties.</p>
+      </div>
+    </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="fade-in-section">
+      <h2>Certificate</h2>
+      <div class="cer-grid">
+        <img src="images/certificate1.png" alt="Certificate1">
+        <img src="images/certificate12.jpeg" alt="Certificate12">
+        <img src="images/certificate3.jpeg" alt="Certificate3">
+        <img src="images/certificate14.jpeg" alt="Certificate14">
+        <img src="images/certificate15.jpeg" alt="Certificate15">
+        <img src="images/certificate6.jpeg" alt="Certificate6">
+        <img src="images/certificate7.jpeg" alt="Certificate7">
+        <img src="images/certificate8.jpeg" alt="Certificate8">
+        <img src="images/certificate4.jpeg" alt="Certificate4">
+        <img src="images/certificate91.jpeg" alt="Certificate91">
+        <img src="images/certificate2.jpeg" alt="Certificate2">
+        <img src="images/certificate5.jpeg" alt="Certificate5">
+        <img src="images/certificate92.jpeg" alt="Certificate92">
+        <img src="images/certificate11.jpeg" alt="Certificate11">
+        <img src="images/certificate13.jpeg" alt="Certificate13">
+        <img src="images/certificate9.jpeg" alt="Certificate9">
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <!-- เพิ่ม ID Contact เพื่อให้ Nav Bar ลิงก์มาได้ -->
+      <div id="contact">
+        <p>© 2025 t Portfolio. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript สำหรับควบคุมเมนูมือถือ -->
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true' || false;
+            menuToggle.setAttribute('aria-expanded', !isExpanded);
+            
+            // ใช้ class is-open ใน CSS เพื่อจัดการการแสดงผล
+            mobileMenu.classList.toggle('is-open');
+
+            // ปรับความสูงของเมนูให้เหมาะสมกับการแสดงผล
+            if (mobileMenu.classList.contains('is-open')) {
+                // คำนวณความสูงทั้งหมดของเมนู
+                mobileMenu.style.height = mobileMenu.scrollHeight + 'px';
+            } else {
+                mobileMenu.style.height = '0';
+            }
+        });
+
+        // ปิดเมนูเมื่อคลิกลิงก์
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.setAttribute('aria-expanded', 'false');
+                mobileMenu.classList.remove('is-open');
+                mobileMenu.style.height = '0';
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
